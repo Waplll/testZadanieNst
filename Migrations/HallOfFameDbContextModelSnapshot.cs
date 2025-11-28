@@ -24,7 +24,9 @@ namespace HallOfFame.Migrations
                         .HasColumnType("INTEGER");
 
                     b.Property<DateTime>("CreatedAt")
-                        .HasColumnType("TEXT");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("TEXT")
+                        .HasDefaultValueSql("CURRENT_TIMESTAMP");
 
                     b.Property<string>("DisplayName")
                         .IsRequired()
@@ -39,10 +41,23 @@ namespace HallOfFame.Migrations
                         .HasMaxLength(200)
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("SkillsJson")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasMaxLength(5000)
+                        .HasColumnType("TEXT")
+                        .HasDefaultValue("[]");
+
                     b.Property<DateTime>("UpdatedAt")
-                        .HasColumnType("TEXT");
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("TEXT")
+                        .HasDefaultValueSql("CURRENT_TIMESTAMP");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("IsActive");
+
+                    b.HasIndex("Name");
 
                     b.ToTable("Persons");
 
@@ -50,123 +65,23 @@ namespace HallOfFame.Migrations
                         new
                         {
                             Id = 1L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4891),
+                            CreatedAt = new DateTime(2025, 11, 28, 9, 4, 9, 518, DateTimeKind.Utc).AddTicks(6470),
                             DisplayName = "Ivan Petrov",
                             IsActive = true,
                             Name = "Иван Петров",
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4892)
+                            SkillsJson = "[{\"name\":\"C#\",\"level\":9},{\"name\":\"ASP.NET Core\",\"level\":8},{\"name\":\"SQL Server\",\"level\":7}]",
+                            UpdatedAt = new DateTime(2025, 11, 28, 9, 4, 9, 518, DateTimeKind.Utc).AddTicks(6471)
                         },
                         new
                         {
                             Id = 2L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4894),
+                            CreatedAt = new DateTime(2025, 11, 28, 9, 4, 9, 518, DateTimeKind.Utc).AddTicks(6473),
                             DisplayName = "Maria Sidorova",
                             IsActive = true,
                             Name = "Мария Сидорова",
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4894)
+                            SkillsJson = "[{\"name\":\"TypeScript\",\"level\":8},{\"name\":\"React\",\"level\":9},{\"name\":\"Node.js\",\"level\":7}]",
+                            UpdatedAt = new DateTime(2025, 11, 28, 9, 4, 9, 518, DateTimeKind.Utc).AddTicks(6473)
                         });
-                });
-
-            modelBuilder.Entity("HallOfFame.Models.Skill", b =>
-                {
-                    b.Property<long>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("INTEGER");
-
-                    b.Property<DateTime>("CreatedAt")
-                        .HasColumnType("TEXT");
-
-                    b.Property<byte>("Level")
-                        .HasColumnType("INTEGER");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("TEXT");
-
-                    b.Property<long>("PersonId")
-                        .HasColumnType("INTEGER");
-
-                    b.Property<DateTime>("UpdatedAt")
-                        .HasColumnType("TEXT");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("PersonId");
-
-                    b.ToTable("Skills");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = 1L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4898),
-                            Level = (byte)9,
-                            Name = "C#",
-                            PersonId = 1L,
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4898)
-                        },
-                        new
-                        {
-                            Id = 2L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4900),
-                            Level = (byte)8,
-                            Name = "ASP.NET Core",
-                            PersonId = 1L,
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4900)
-                        },
-                        new
-                        {
-                            Id = 3L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4902),
-                            Level = (byte)7,
-                            Name = "SQL Server",
-                            PersonId = 1L,
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4903)
-                        },
-                        new
-                        {
-                            Id = 4L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4904),
-                            Level = (byte)8,
-                            Name = "TypeScript",
-                            PersonId = 2L,
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4904)
-                        },
-                        new
-                        {
-                            Id = 5L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4906),
-                            Level = (byte)9,
-                            Name = "React",
-                            PersonId = 2L,
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4906)
-                        },
-                        new
-                        {
-                            Id = 6L,
-                            CreatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4908),
-                            Level = (byte)7,
-                            Name = "Node.js",
-                            PersonId = 2L,
-                            UpdatedAt = new DateTime(2025, 11, 19, 17, 57, 39, 989, DateTimeKind.Utc).AddTicks(4908)
-                        });
-                });
-
-            modelBuilder.Entity("HallOfFame.Models.Skill", b =>
-                {
-                    b.HasOne("HallOfFame.Models.Person", "Person")
-                        .WithMany("Skills")
-                        .HasForeignKey("PersonId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Person");
-                });
-
-            modelBuilder.Entity("HallOfFame.Models.Person", b =>
-                {
-                    b.Navigation("Skills");
                 });
 #pragma warning restore 612, 618
         }

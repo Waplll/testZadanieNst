@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HallOfFame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a2dd8062dbd811c2734914f5faade72657b3d83")]
 [assembly: System.Reflection.AssemblyProductAttribute("HallOfFame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HallOfFame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

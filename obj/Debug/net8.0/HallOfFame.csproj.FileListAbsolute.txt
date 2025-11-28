@@ -167,3 +167,4 @@ C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\obj\Debug\net8.0\refint\HallO
 C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\obj\Debug\net8.0\HallOfFame.pdb
 C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\obj\Debug\net8.0\HallOfFame.genruntimeconfig.cache
 C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\obj\Debug\net8.0\ref\HallOfFame.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\obj\Debug\net8.0\HallOfFame.sourcelink.json
