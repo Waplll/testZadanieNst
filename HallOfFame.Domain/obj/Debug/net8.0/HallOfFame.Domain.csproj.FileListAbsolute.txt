@@ -1,0 +1,12 @@
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\bin\Debug\net8.0\HallOfFame.Domain.deps.json
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\bin\Debug\net8.0\HallOfFame.Domain.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\bin\Debug\net8.0\HallOfFame.Domain.pdb
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\HallOfFame.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\HallOfFame.Domain.AssemblyInfoInputs.cache
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\HallOfFame.Domain.AssemblyInfo.cs
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\HallOfFame.Domain.csproj.CoreCompileInputs.cache
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\HallOfFame.Domain.sourcelink.json
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\HallOfFame.Domain.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\refint\HallOfFame.Domain.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\HallOfFame.Domain.pdb
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Domain\obj\Debug\net8.0\ref\HallOfFame.Domain.dll

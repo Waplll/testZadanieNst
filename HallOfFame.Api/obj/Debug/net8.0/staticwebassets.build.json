@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "lS+TqMfmMLbKOnR7Q+rxfyfi917QENH/2pTs0gEZg8E=",
+  "Source": "HallOfFame.Api",
+  "BasePath": "_content/HallOfFame.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

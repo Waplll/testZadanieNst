@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "MfvcwqLzfVc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mario\\RiderProjects\\HallOfFame\\HallOfFame\\HallOfFame.Application\\HallOfFame.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mario\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512",
+    "C:\\Users\\mario\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.1\\microsoft.extensions.logging.abstractions.10.0.1.nupkg.sha512",
+    "C:\\Users\\mario\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.1\\system.diagnostics.diagnosticsource.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

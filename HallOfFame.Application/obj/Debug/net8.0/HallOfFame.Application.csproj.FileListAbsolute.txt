@@ -1,0 +1,16 @@
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.csproj.AssemblyReference.cache
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.AssemblyInfoInputs.cache
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.AssemblyInfo.cs
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.csproj.CoreCompileInputs.cache
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.sourcelink.json
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\bin\Debug\net8.0\HallOfFame.Application.deps.json
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\bin\Debug\net8.0\HallOfFame.Application.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\bin\Debug\net8.0\HallOfFame.Application.pdb
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\bin\Debug\net8.0\HallOfFame.Domain.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\bin\Debug\net8.0\HallOfFame.Domain.pdb
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFa.11E11429.Up2Date
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\refint\HallOfFame.Application.dll
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\HallOfFame.Application.pdb
+C:\Users\mario\RiderProjects\HallOfFame\HallOfFame\HallOfFame.Application\obj\Debug\net8.0\ref\HallOfFame.Application.dll
